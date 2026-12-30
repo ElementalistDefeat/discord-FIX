@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elementalistdefeat.github.io/discord-FIX/sitemap.xml
